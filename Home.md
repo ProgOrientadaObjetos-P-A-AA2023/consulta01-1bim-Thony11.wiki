@@ -1,4 +1,4 @@
-#                                    > Programación orientada a objetos en Python
+#                                     Programación orientada a objetos en Python
 ## Clase
  El concepto de una clase es el mismo en cualquier lenguaje de programación, desde java hasta Python. Se lo define como una plantilla cuyo principal objetivo es la creación de objetos. Una clase está encargada de definir una serie de elementos que determinan un estado, llamados atributos, y un comportamiento de dichos atributos. (Programacion.net, 2016)
 
